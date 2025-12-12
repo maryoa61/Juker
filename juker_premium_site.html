@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JUKER (JUK)</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0d0d0f;
+    color: #fff;
+    overflow-x: hidden;
+}
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    animation: fadeIn 1.5s ease;
+}
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+.card {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.07);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 40px rgba(0,150,255,0.3);
+    animation: glow 3s infinite alternate;
+}
+@keyframes glow {
+    from { box-shadow: 0 0 20px rgba(0,150,255,0.3); }
+    to { box-shadow: 0 0 40px rgba(0,150,255,0.6); }
+}
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 3px solid #1fa2ff;
+    animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+    0%,100% {transform: translateY(0);}
+    50% {transform: translateY(-10px);}
+}
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: #1fa2ff;
+    color: #000;
+    border-radius: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.button:hover {
+    background: #00eaff;
+    transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>JUKER (JUK)</h1>
+    <div class="card">
+        <img src="https://i.imgur.com/k5D8FvQ.png" alt="logo">
+        <p><strong>Network:</strong> Base Mainnet (8453)</p>
+        <p><strong>Contract:</strong> 0xe82b8bcBF3409a815c4f2AA63c8e847F3c5c4a92</p>
+        <p>JUKER is a next-generation ERC20 token built on Base Network, focused on transparency, fair trading, and community-driven growth.</p>
+        <a class="button" href="#" target="_blank">Whitepaper (Soon)</a><br>
+        <a class="button" href="https://basescan.org/address/0xe82b8bcBF3409a815c4f2AA63c8e847F3c5c4a92" target="_blank">View on BaseScan</a>
+    </div>
+</div>
+
+</body>
+</html>
